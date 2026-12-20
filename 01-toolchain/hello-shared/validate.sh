@@ -1,5 +1,5 @@
 export CROSS_COMPILE=aarch64-linux-
-export PATH=~/rt-work/aarch64--glibc--stable-2024.05-1/bin:$PATH
+export PATH=/mnt/ssd/rt-work/aarch64--glibc--stable-2024.05-1/bin:$PATH
 {
 	printf 'CROSS_COMPILE+%s\n' "$CROSS_COMPILE"
 	"${CROSS_COMPILE}gcc" --version &&
